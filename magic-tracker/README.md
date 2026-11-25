@@ -1,16 +1,5 @@
-# React + Vite
+# Magic Tracker
+Magic Tracker is a simple application for Magic/Van drivers and users, mainly college students who have to wait outside the college, unsure whether the van will come or where it is.
+Drivers also waste time waiting to see whether students will come before moving forward. As a result, a lot of time is wasted for both drivers and students.
+The application solves this problem by sharing the driver’s live location with students. Students can mark whether they will come and select their route direction. The app also shows how many students are coming for the van, helping the driver decide when to move forward.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
